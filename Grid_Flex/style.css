@@ -1,0 +1,202 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'gilroy';
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    
+}
+#nav{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 10px;
+    gap: 20px;
+    size: 30px;
+}
+#nav i{
+    background-color: black;
+    padding: 10px;
+    color:white;
+    size: 15px;
+    border-radius: 50%;
+    
+}
+
+#nav h4{
+    font-size: 20px;
+    font-weight: 600;
+}
+#center {
+    /* background-color: aquamarine; */
+    width: 100%;
+    padding: 20px 80px;}
+#center h1{
+    font-size: 4vw;
+    font-weight: 600;
+    line-height: 5vw
+}
+#center-in{
+    
+    width: 100%;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#center-in p{
+    font-size: 1.5vw;
+    font-weight: 300;
+    line-height: 2vw
+}
+#right{
+    width: 20%;
+}
+.elem{
+    
+    padding: 20px 0;
+    border-top: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    
+}
+
+
+
+.elem a{
+    color: black;
+    text-decoration: none;
+    font-weight: 800;
+    line-height: 14px;
+    font-size:14px ;
+    
+}
+.elem i{
+    font-size: 25px;
+    font-weight: 500;
+    opacity: 0;
+}
+.elem:hover i{
+   
+    opacity: 1;
+}
+.elem:hover{
+    text-decoration: underline;
+    background-color: rgb(224, 214, 244);
+}
+#bottom{
+    height: 50%;
+    width: 100%;
+    background-image: url(https://www.fashna.com/wp-content/uploads/2024/05/Best-Leather-Jackets-for-Men-and-Women.jpg);
+    background-size: cover;
+    background-position:0 25%;
+}
+
+
+@media (max-width:600px) {
+    #nav{
+        background-color: rgb(212, 212, 202);
+        height: 60px;
+        padding: 20px;
+        gap: 12px;
+        
+        
+    }
+    #nav i{
+        background-color: black;
+        padding: 8px;
+        color:white;
+        size: 14px;
+        border-radius: 50%;
+        
+    }
+
+    #nav h4{
+        font-size: 10px;
+        font-weight: 300
+        
+    }
+
+    #center {
+        /* background-color: aquamarine; */
+        width: 100%;
+        padding: 15px 20px;
+    }
+    #center h1{
+        font-size: 09vw;
+        font-weight: 400;
+        line-height: 11vw
+    }
+    #center-in{
+        
+        width: 100%;
+        margin-top: 18px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 20px;
+    }
+    
+    #center-in p{
+        font-size: 3vw;
+        font-weight: 300;
+        line-height: 5vw
+    }
+    #right{
+        width: 100%
+    }
+    .elem{
+        
+        padding: 20px 0;
+        border-top: 0.5px solid black;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        
+        
+    }
+    
+    
+    
+    .elem a{
+        color: rgb(45, 44, 44);
+        text-decoration: none;
+        font-weight: 800;
+        font-size: 12px;
+        line-height: 05px;
+        
+    }
+    .elem i{
+        font-size: 16px;
+        font-weight: 300;
+        opacity: 1;
+    }
+    .elem:hover i{
+       
+        opacity: 1;
+    }
+    .elem:hover{
+        text-decoration: underline;
+        background-color: rgb(238, 243, 205);
+    }
+
+    #bottom{
+        height: 30%;
+        width: 100%;
+        background-image: url(https://www.fashna.com/wp-content/uploads/2024/05/Best-Leather-Jackets-for-Men-and-Women.jpg);
+        background-size: cover;
+        
+    }
+}
